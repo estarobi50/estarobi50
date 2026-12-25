@@ -25,6 +25,7 @@ I'm the founder of **[Digital Culture IT Solutions](https://digitalcultureit.com
 
 | Project | What it is |
 |---|---|
+| [EZ-Downloader](https://github.com/estarobi50/EZ-Downloader) 🔒 | Mac app that downloads YouTube videos and MP3s, with a music player for Mac and iPhone and live Metal visualizers |
 | [s3-browser](https://github.com/estarobi50/s3-browser) 🔒 | Private web UI for an S3 bucket using the Amplify UI Storage Browser, Cognito sign-in and a scoped IAM role |
 | [jeanie-ai-denim-fit-finder](https://github.com/estarobi50/jeanie-ai-denim-fit-finder) 🔒 | AI-powered body-shape and denim fit analyzer on AWS serverless infrastructure |
 | [digitalculture-design-projects](https://github.com/estarobi50/digitalculture-design-projects) 🔒 | Showcase of web design projects |

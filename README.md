@@ -1,6 +1,6 @@
 # Hi, I'm Eric 👋 ☁️ 💻
 
-**AWS | Cloud Engineering | Infrastructure**
+**AWS | Cloud Engineering | Infrastructure | Web Development | Hosting | App Development**
 20+ years building practical, scalable, hybrid cloud solutions.
 
 I'm the founder of **[Digital Culture IT Solutions](https://digitalcultureit.com)**, an IT consulting firm.

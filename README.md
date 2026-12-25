@@ -12,12 +12,24 @@ I'm the founder of **[Digital Culture IT Solutions](https://digitalcultureit.com
 
 ## What I work with
 
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge)
+![CloudFront](https://img.shields.io/badge/CloudFront-8C4FFF?style=for-the-badge)
+![Route 53](https://img.shields.io/badge/Route_53-8C4FFF?style=for-the-badge)
+![Amazon EC2](https://img.shields.io/badge/Amazon_EC2-ED7100?style=for-the-badge)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
 ![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![NetApp](https://img.shields.io/badge/NetApp_ONTAP-0067C5?style=for-the-badge&logo=netapp&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift_%26_SwiftUI-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![Metal](https://img.shields.io/badge/Metal_Shaders-555555?style=for-the-badge&logo=apple&logoColor=white)
+![Excel and VBA](https://img.shields.io/badge/Excel_%26_VBA-217346?style=for-the-badge)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge)
 
 ---
 
